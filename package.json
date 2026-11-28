@@ -1,0 +1,12 @@
+{
+  "name": "ct-manager-demo",
+  "version": "3.4.1-demo",
+  "private": true,
+  "description": "CT Manager - versao de demonstracao (dados ficticios)",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning iniciar-demo.js"
+  }
+}
